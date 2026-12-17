@@ -1,0 +1,436 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gravatas masculinas Saint Laurent · catálogo em português</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gold:#a8802f;--ink:#16181d;--mut:#6b7280;--line:#e6e8ec;--bg:#f6f7f9}
+body{font-family:"Helvetica Neue",Arial,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hw{max-width:1400px;margin:0 auto;padding:14px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.brand{font-size:12px;letter-spacing:.34em;color:var(--gold);font-weight:700}
+h1{font-size:19px;font-weight:600;letter-spacing:.02em}
+.sub{font-size:12px;color:var(--mut);margin-top:2px}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;min-width:250px}
+.search input{border:0;outline:0;font-size:13px;width:100%;background:transparent}
+.hero{max-width:1400px;margin:0 auto;padding:26px 20px 4px}
+.hero p,.hero{font-size:13.5px;color:var(--mut);line-height:1.7;max-width:820px}
+.notice{max-width:1400px;margin:12px auto 0;padding:10px 14px;font-size:12px;color:#8a6d1f;background:#fdf8ec;border:1px solid #f0e3c4;border-radius:10px}
+.grid{max-width:1400px;margin:0 auto;padding:22px 20px 60px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:.16s;display:flex;flex-direction:column}
+.tile:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(16,18,24,.09);border-color:#d9dce2}
+.shot{position:relative;aspect-ratio:1/1;background:#f4f5f7;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;transition:.45s}
+.tile:hover .shot img{transform:scale(1.04)}
+.tbadge{position:absolute;top:8px;left:8px;background:rgba(168,128,47,.92);color:#fff;font-size:9.5px;font-weight:700;letter-spacing:.07em;padding:4px 8px;border-radius:999px}
+.nph{position:absolute;bottom:8px;right:8px;background:rgba(22,24,29,.7);color:#fff;font-size:10px;padding:3px 8px;border-radius:999px}
+.body{padding:11px 12px 13px;display:flex;flex-direction:column;gap:5px;flex:1}
+.model{font-size:11px;letter-spacing:.12em;color:var(--gold);font-weight:700}
+.ttl{font-size:13px;line-height:1.45;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{font-size:11.5px;color:var(--mut);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:6px}
+.more{font-size:11.5px;color:var(--gold);font-weight:600}
+footer{max-width:1400px;margin:0 auto;padding:0 20px 50px;font-size:12px;color:var(--mut);line-height:1.8}
+#ov{position:fixed;inset:0;background:rgba(12,13,17,.78);display:none;z-index:60;padding:28px 16px;overflow:auto}
+#ov.on{display:block}
+.sheet{max-width:1180px;margin:0 auto;background:#fff;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1.05fr 1fr;position:relative}
+.gal{background:#f2f3f5;padding:16px;display:flex;flex-direction:column;gap:10px}
+.stage{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;cursor:zoom-in}
+.stage img{max-width:100%;max-height:100%;object-fit:contain}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap;max-height:150px;overflow:auto}
+.thumb{width:48px;height:48px;object-fit:cover;border-radius:6px;border:2px solid transparent;opacity:.6;cursor:pointer}
+.thumb.on{border-color:var(--gold);opacity:1}
+.info{padding:26px 28px;overflow:auto;max-height:86vh}
+.info .model{font-size:11px;letter-spacing:.22em;color:var(--gold);font-weight:700}
+.info h2{font-size:20px;font-weight:600;margin:8px 0 14px;line-height:1.35}
+.specs{width:100%;border-collapse:collapse;font-size:13.5px}
+.specs td{padding:7px 0;border-bottom:1px dashed var(--line);vertical-align:top}
+.specs td:first-child{color:var(--mut);width:140px}
+.desc{margin-top:14px;font-size:13.5px;line-height:1.8;color:#3d4149}
+.close{position:fixed;top:16px;right:20px;width:46px;height:46px;border-radius:50%;background:#fff;border:2px solid #111;box-shadow:0 4px 16px rgba(0,0,0,.35);color:#111;font-size:26px;font-weight:800;line-height:41px;text-align:center;cursor:pointer;opacity:1;z-index:70}.close:hover{background:#111;color:#fff}
+#zoom{position:fixed;inset:0;background:rgba(8,9,12,.96);display:none;align-items:center;justify-content:center;z-index:80}
+#zoom.on{display:flex}
+#zoom img{max-width:94vw;max-height:90vh;object-fit:contain}
+#zoom .nav{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:36px;padding:18px;cursor:pointer;opacity:.7}
+#zoom .prev{left:8px}#zoom .next{right:8px}
+@media(max-width:1300px){.grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(3,1fr)}.sheet{grid-template-columns:1fr}.info{max-height:none}}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.info{padding:18px}}
+
+.brandbar{max-width:1400px;margin:0 auto;padding:4px 20px 10px;display:flex;gap:8px;flex-wrap:wrap}
+.bb{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;font-size:12.5px;color:#4b5563;text-decoration:none}
+.bb:hover{border-color:#c9b07a;color:#8a6d1f}
+.bb.on{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:600}
+.secwrap{max-width:1400px;margin:0 auto;padding:26px 20px 0;scroll-margin-top:76px}
+.secwrap h2{font-size:16px;font-weight:600;display:flex;align-items:center;gap:10px}
+.secwrap h2 .cnt{font-size:12px;color:var(--mut);font-weight:400}
+.secwrap h2:after{content:'';flex:1;height:1px;background:var(--line)}
+.grid.sec{max-width:none;padding:14px 0 0}
+.bchip{position:absolute;left:8px;bottom:8px;background:rgba(22,24,29,.72);color:#fff;font-size:10px;letter-spacing:.04em;padding:3px 8px;border-radius:999px}
+.tile .ttl{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:37px}
+.tile .meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.more-btn{display:block;margin:20px auto 6px;padding:10px 22px;border:1px solid var(--line);background:#fff;border-radius:999px;font-size:13px;color:#4b5563;cursor:pointer}
+.more-btn:hover{border-color:#c9b07a;color:#8a6d1f}
+.tile .bchip{display:none}
+#ov .close{background:#111!important;color:#fff!important;border:0!important;width:auto!important;height:52px!important;line-height:52px!important;padding:0 20px 0 16px!important;border-radius:26px!important;font-size:24px!important;font-weight:800!important;box-shadow:0 8px 24px rgba(0,0,0,.5)!important;top:14px!important;right:14px!important;position:fixed!important;z-index:80!important}
+#ov .close::after{content:' Fechar';font-size:14px;letter-spacing:.1em;text-transform:uppercase;vertical-align:2px}
+#ov .close:hover{background:#000!important}
+@media(max-width:640px){#ov{padding:70px 12px 20px}#ov .close{height:46px!important;line-height:46px!important;font-size:20px!important;padding:0 16px 0 12px!important}}
+</style>
+<meta name="referrer" content="no-referrer"><style>.lojaZap{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));right:12px;z-index:99999;color:white;background:#087747;padding:13px 17px;border-radius:28px;font:bold 14px Arial;text-decoration:none;box-shadow:0 4px 18px #0002}.homeLoja{right:auto;left:12px;background:#222}body{padding-bottom:74px}body:has(#zoom.on) .lojaZap{display:none}@media(max-width:400px){.lojaZap{font-size:12px;padding:12px}}</style><script defer src="contato.js"></script><script defer src="loja.js"></script></head>
+<body>
+<header><div class="hw">
+  <div><h1>Gravatas masculinas Saint Laurent</h1><div class="sub">3 séries · 36 fotos · todas as fotos de cada série</div></div>
+  <div class="search"><input id="q" placeholder="Buscar por modelo, cor ou material"></div>
+</div></header>
+
+<div class="brandbar" id="bb"><a class="bb on" href="#top">Todas (3)</a></div>
+<div id="sections"></div>
+<footer>Catálogo para uso interno de vendas · imagens e descrições baseadas nas informações do fornecedor · atualizado em 04/12/2026.</footer>
+<div id="ov"><span class="close">&times;</span><div class="sheet" id="sheet"></div></div>
+<div id="zoom"><span class="nav prev">&#8249;</span><span class="nav next">&#8250;</span><img id="zimg" alt=""></div>
+<script>
+var ITEMS = [{"brand": "Gravatas", "k": " 1 seda", "main": "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/0.jpg?x-oss-process=image/resize,w_900/quality,q_85", "badge": "SÉRIE", "imgs": ["https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/0.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/1.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/2.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/3.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/4.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/5.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/6.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/7.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/8.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/9.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/10.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/4a5f126118934232b4124e8d3510c2a0/11.jpg?x-oss-process=image/resize,w_900/quality,q_85"], "title": "Gravata Saint Laurent — série com 12 modelos", "specs": {"Modelo": "Não informado", "Material": "seda", "Largura": "8 cm (padrão)", "Modelos na série": "12"}, "desc": "Gravata Saint Laurent masculina em seda, réplica premium com acabamento de alta qualidade. Série com 12 modelos/estampas diferentes — deslize as fotos para ver todos. Largura padrão 8 cm; acompanha embalagem."}, {"brand": "Gravatas", "k": " 2 seda", "main": "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/0.jpg?x-oss-process=image/resize,w_900/quality,q_85", "badge": "SÉRIE", "imgs": ["https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/0.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/1.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/2.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/3.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/4.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/5.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/6.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/7.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/8.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/9.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/10.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/2edfdb41c5084455872ec38321e5f4dc/11.jpg?x-oss-process=image/resize,w_900/quality,q_85"], "title": "Gravata Saint Laurent — série com 12 modelos", "specs": {"Modelo": "Não informado", "Material": "seda", "Largura": "8 cm (padrão)", "Modelos na série": "12"}, "desc": "Gravata Saint Laurent masculina em seda, réplica premium com acabamento de alta qualidade. Série com 12 modelos/estampas diferentes — deslize as fotos para ver todos. Largura padrão 8 cm; acompanha embalagem."}, {"brand": "Gravatas", "k": " 3 seda", "main": "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/0.jpg?x-oss-process=image/resize,w_900/quality,q_85", "badge": "SÉRIE", "imgs": ["https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/0.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/1.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/2.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/3.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/4.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/5.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/6.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/7.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/8.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/9.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/10.jpg?x-oss-process=image/resize,w_900/quality,q_85", "https://product.aliyizhan.com/person/9494af810677466f8b36bcb1315df80d/12dd05ad58d245948edd113cbf5d681f/11.jpg?x-oss-process=image/resize,w_900/quality,q_85"], "title": "Gravata Saint Laurent — série com 12 modelos", "specs": {"Modelo": "Não informado", "Material": "seda", "Largura": "8 cm (padrão)", "Modelos na série": "12"}, "desc": "Gravata Saint Laurent masculina em seda, réplica premium com acabamento de alta qualidade. Série com 12 modelos/estampas diferentes — deslize as fotos para ver todos. Largura padrão 8 cm; acompanha embalagem."}];
+var grid = document.getElementById('grid');
+var q = document.getElementById('q');
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+var ORDER=["Gravatas"], CHUNK=48, secs={};
+function tileOf(it,i){
+  var specLine=[it.specs['Modelo'],it.specs['Material'],it.specs['Largura']].filter(Boolean).join(' · ');
+  var el=document.createElement('article');
+  el.className='tile'; el.dataset.k=it.k; el.dataset.brand=it.brand||'';
+  el.innerHTML='<div class="shot"><img src="'+it.main+'" loading="lazy" alt="">'+
+    (it.badge?'<span class="tbadge">'+esc(it.badge)+'</span>':'')+
+    '<span class="nph">'+it.imgs.length+' fotos</span>'+
+    (it.brand?'<span class="bchip">'+esc(it.brand)+'</span>':'')+'</div>'+
+    '<div class="body"><div class="model">'+esc(it.specs['Modelo']||'—')+'</div>'+
+    '<div class="ttl">'+esc(it.title)+'</div>'+
+    '<div class="meta">'+esc(specLine)+'</div>'+
+    '<div class="foot"><span class="more">Ver detalhes</span></div></div>';
+  el.addEventListener('click',function(){openItem(i);});
+  return el;
+}
+ORDER.forEach(function(b){
+  var list=[];
+  ITEMS.forEach(function(it,i){ if(it.brand===b) list.push(i); });
+  if(!list.length) return;
+  var sec=document.createElement('section');
+  sec.className='secwrap'; sec.id='b_'+b.replace(/ /g,'_'); sec.dataset.brand=b;
+  var h=document.createElement('h2');
+  h.innerHTML='<span>'+esc(b)+'</span><span class="cnt">'+list.length+' modelos</span>';
+  var g=document.createElement('div'); g.className='grid sec';
+  var btn=document.createElement('button'); btn.className='more-btn';
+  sec.appendChild(h); sec.appendChild(g); sec.appendChild(btn);
+  document.getElementById('sections').appendChild(sec);
+  var pos=0;
+  function more(){
+    var end=Math.min(pos+CHUNK,list.length);
+    var frag=document.createDocumentFragment();
+    for(var k=pos;k<end;k++){ frag.appendChild(tileOf(ITEMS[list[k]],list[k])); }
+    g.appendChild(frag); pos=end;
+    btn.textContent = pos<list.length ? ('Carregar mais '+(list.length-pos)+' modelos') : '';
+    btn.style.display = pos<list.length ? 'block' : 'none';
+  }
+  btn.addEventListener('click',more);
+  if(window.IntersectionObserver){
+    new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting) more();});},{rootMargin:'600px'}).observe(btn);
+  }
+  more();
+  secs[b]=g;
+});
+q.addEventListener('input',function(){
+  var v=q.value.trim().toLowerCase();
+  [].slice.call(document.querySelectorAll('#sections .tile')).forEach(function(c){
+    c.style.display=!v||c.dataset.k.indexOf(v)>-1?'':'none';
+  });
+  [].slice.call(document.querySelectorAll('#sections .secwrap')).forEach(function(s){
+    var vis=[].slice.call(s.querySelectorAll('.tile')).some(function(t){return t.style.display!=='none';});
+    s.style.display=vis?'':'none';
+  });
+  [].slice.call(document.querySelectorAll('.more-btn')).forEach(function(b){ b.style.display = v ? 'none' : 'block'; });
+});
+var ov=document.getElementById('ov'), sheet=document.getElementById('sheet'), cur=null, idx=0;
+function openItem(i){
+  var it=ITEMS[i]; cur=it; idx=0;
+  var rows='';
+  Object.keys(it.specs).forEach(function(k){ rows+='<tr><td>'+esc(k)+'</td><td>'+esc(it.specs[k])+'</td></tr>'; });
+  var th=it.imgs.map(function(u,j){return '<img class="thumb'+(j===0?' on':'')+'" src="'+u+'" data-j="'+j+'" loading="lazy" alt="">';}).join('');
+  sheet.innerHTML =
+    '<div class="gal"><div class="stage" id="stage"><img id="mainimg" src="'+it.imgs[0]+'" alt=""></div><div class="thumbs" id="thumbs">'+th+'</div></div>'+
+    '<div class="info"><div class="model">Mod. '+esc(it.specs['Modelo']||'—')+'</div><h2>'+esc(it.title)+'</h2>'+
+    '<table class="specs">'+rows+'</table><p class="desc">'+esc(it.desc)+'</p></div>';
+  ov.classList.add('on');
+  [].slice.call(sheet.querySelectorAll('.thumb')).forEach(function(t){t.addEventListener('click',function(){idx=+t.dataset.j;syncGem();});});
+  document.getElementById('stage').addEventListener('click',function(){zOpen();});
+  syncGem();
+}
+function syncGem(){
+  if(!cur) return;
+  document.getElementById('mainimg').src=cur.imgs[idx];
+  [].slice.call(document.querySelectorAll('#thumbs .thumb')).forEach(function(t,j){t.classList.toggle('on',j===idx);});
+}
+ov.addEventListener('click',function(e){if(e.target===ov)ov.classList.remove('on')});
+document.querySelector('#ov .close').addEventListener('click',function(){ov.classList.remove('on')});
+document.addEventListener('keydown',function(e){
+  if(!ov.classList.contains('on'))return;
+  if(e.key==='Escape'){ov.classList.remove('on');document.getElementById('zoom').classList.remove('on');}
+  if(e.key==='ArrowRight'){idx=(idx+1)%cur.imgs.length;syncGem();zSync();}
+  if(e.key==='ArrowLeft'){idx=(idx-1+cur.imgs.length)%cur.imgs.length;syncGem();zSync();}
+});
+var zoom=document.getElementById('zoom'), zimg=document.getElementById('zimg');
+function zOpen(){zimg.src=cur.imgs[idx];zoom.classList.add('on');}
+function zSync(){if(zoom.classList.contains('on')){zimg.src=cur.imgs[idx];}}
+zoom.addEventListener('click',function(e){if(e.target===zoom)zoom.classList.remove('on')});
+document.querySelector('#zoom .next').addEventListener('click',function(e){e.stopPropagation();idx=(idx+1)%cur.imgs.length;syncGem();zSync();});
+document.querySelector('#zoom .prev').addEventListener('click',function(e){e.stopPropagation();idx=(idx-1+cur.imgs.length)%cur.imgs.length;syncGem();zSync();});
+</script>
+
+<script>
+(function(){var ov=document.getElementById('ov');if(!ov)return;
+document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Esc'){ov.classList.remove('on');}});
+ov.addEventListener('click',function(e){if(e.target===ov){ov.classList.remove('on');}});})();
+</script>
+<style>#bk{position:fixed;left:14px;bottom:14px;z-index:55;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#16181d;border:1px solid #d9dce2;border-radius:999px;padding:10px 16px;font:600 13px/1 "Helvetica Neue",Arial,"Segoe UI",Roboto,sans-serif;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}#bk:hover{background:#16181d;color:#fff;border-color:#16181d}@media(max-width:720px){#bk{padding:9px 13px;font-size:12.5px}}</style><a id="bk" href="app_17kda4m0jvb.html" rel="noopener">‹ Índice</a><style>
+#lb{position:fixed;inset:0;background:#08090c;display:none;z-index:130;touch-action:pan-y pinch-zoom}
+#lb.on{display:block}
+#lbimg{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-width:100vw;max-height:100vh;width:auto;height:auto;user-select:none;-webkit-user-drag:none}
+#lb.count,#lbc{position:absolute;top:12px;left:50%;transform:translateX(-50%);color:#fff;font:600 13px/1 Arial,sans-serif;background:rgba(255,255,255,.16);padding:8px 14px;border-radius:999px;letter-spacing:.04em;z-index:3}
+#lbclose{position:absolute;top:10px;right:10px;width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:#111;font-size:20px;font-weight:700;line-height:42px;text-align:center;z-index:4;cursor:pointer}
+#lbprev,#lbnext{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:64px;border:0;border-radius:12px;background:rgba(255,255,255,.88);color:#111;font-size:30px;font-weight:700;line-height:1;z-index:4;cursor:pointer}
+#lbprev{left:8px}#lbnext{right:8px}
+#lbprev:active,#lbnext:active,#lbclose:active{background:#fff}
+#lbsave{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:#fff;color:#111;text-decoration:none;
+  font:700 14px/1 Arial,sans-serif;padding:12px 22px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.4);z-index:4}
+@media(max-width:720px){#lbprev,#lbnext{width:40px;height:56px;font-size:26px;background:rgba(255,255,255,.82)}
+ #lbsave{padding:11px 18px;font-size:13px}}
+</style><script>
+(function(){
+  if(document.getElementById('lb')) return;
+  var lb=document.createElement('div'); lb.id='lb';
+  lb.innerHTML='<img id="lbimg" alt=""><div id="lbc"></div><button id="lbclose">&#10005;</button>'
+    +'<button id="lbprev">&#8249;</button><button id="lbnext">&#8250;</button>'
+    +'<a id="lbsave" target="_blank" rel="noopener">Baixar foto</a>';
+  document.body.appendChild(lb);
+  var img=document.getElementById('lbimg'), cb=document.getElementById('lbc'), save=document.getElementById('lbsave');
+  function hi(u){ return u.replace(/resize,w_\d+/, 'resize,w_1600'); }
+  function render(){
+    var c=window.cur, i=window.idx||0;
+    if(!c||!c.imgs||!c.imgs.length) return;
+    var u=hi(c.imgs[i]);
+    if(img.getAttribute('src')!==u) img.src=u;
+    cb.textContent=(i+1)+' / '+c.imgs.length;
+    save.setAttribute('href', u);
+  }
+  window.__lbRender=render;
+  window.zOpen=function(){ lb.classList.add('on'); render(); };
+  window.zSync=function(){ if(lb.classList.contains('on')) render(); };
+  function step(d){
+    var c=window.cur; if(!c) return;
+    window.idx=(window.idx+d+c.imgs.length)%c.imgs.length;
+    if(typeof window.syncGem==='function'){ try{ syncGem(); }catch(e){} }
+    render();
+  }
+  document.getElementById('lbnext').addEventListener('click',function(e){e.stopPropagation();step(1);});
+  document.getElementById('lbprev').addEventListener('click',function(e){e.stopPropagation();step(-1);});
+  document.getElementById('lbclose').addEventListener('click',function(e){e.stopPropagation();lb.classList.remove('on');});
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target===img){} });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape'){lb.classList.remove('on');}
+    if(e.key==='ArrowRight'){step(1);}
+    if(e.key==='ArrowLeft'){step(-1);}
+  });
+  var x0=null,y0=null;
+  img.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;},{passive:true});
+  img.addEventListener('touchend',function(e){
+    if(x0===null)return;
+    var dx=e.changedTouches[0].clientX-x0, dy=e.changedTouches[0].clientY-y0;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)) step(dx<0?1:-1);
+    x0=null;y0=null;
+  },{passive:true});
+})();
+</script><style>
+#ov{z-index:90!important}
+#ov .close{position:fixed!important;top:10px!important;right:10px!important;background:#fff!important;color:#111!important;
+  border:0!important;width:44px!important;height:44px!important;min-width:44px!important;line-height:44px!important;
+  border-radius:50%!important;font-size:19px!important;font-weight:800!important;padding:0!important;text-align:center!important;
+  z-index:210!important;box-shadow:0 4px 16px rgba(0,0,0,.45)!important}
+#ov .close::after{content:''!important;font-size:0!important}
+#ov .close:hover{background:#eee!important}
+.stnav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:58px;border:0;border-radius:10px;
+  background:rgba(255,255,255,.92);color:#111;font:700 26px/1 Arial,sans-serif;z-index:6;cursor:pointer;
+  box-shadow:0 3px 12px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center}
+.stnav.prev{left:6px}.stnav.next{right:6px}
+.stcnt{position:absolute;left:8px;top:8px;background:rgba(20,22,28,.72);color:#fff;font:600 12px/1 Arial,sans-serif;
+  padding:7px 11px;border-radius:999px;z-index:6}
+@media(max-width:900px){
+  #ov{padding:58px 10px 16px!important;background:rgba(8,9,12,.96)!important}
+  #ov .sheet{grid-template-columns:1fr!important;width:100%!important;max-width:640px!important;margin:0 auto!important;
+    background:#fff!important;border-radius:14px!important;padding:8px 8px 2px!important;display:block!important}
+  #ov .stage{position:relative!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;
+    background:#f4f5f7!important;border-radius:10px!important;cursor:zoom-in!important}
+  #ov .stage img,#mainimg{width:100%!important;height:auto!important;max-height:54vh!important;object-fit:contain!important;display:block!important}
+  #ov .thumbs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;max-height:none!important;
+    gap:7px!important;padding:9px 2px 3px!important;-webkit-overflow-scrolling:touch}
+  #ov .thumb{width:58px!important;height:58px!important;flex:0 0 auto!important}
+  #ov .info{max-height:none!important;padding:12px 6px 18px!important;overflow:visible!important}
+  #ov .info h2{font-size:16px!important;line-height:1.35!important}
+  #ov .info .desc{font-size:12.5px!important}
+}
+</style><script>
+(function(){
+  if(window.__stnav) return; window.__stnav=1;
+  function build(){
+    var ov=document.getElementById('ov'); if(!ov||!ov.classList.contains('on')) return;
+    var stage=document.getElementById('stage'); if(!stage||stage.querySelector('.stnav')) return;
+    var prev=document.createElement('button'); prev.className='stnav prev'; prev.innerHTML='&#8249;';
+    var next=document.createElement('button'); next.className='stnav next'; next.innerHTML='&#8250;';
+    var cnt=document.createElement('div'); cnt.className='stcnt';
+    stage.appendChild(prev); stage.appendChild(next); stage.appendChild(cnt);
+    function upd(){
+      var c=window.cur, i=window.idx||0;
+      if(!c) return;
+      cnt.textContent=(i+1)+' / '+c.imgs.length;
+      var th=document.querySelectorAll('#thumbs .thumb');
+      if(th[i]) th[i].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+    }
+    function go(d){
+      var c=window.cur; if(!c) return;
+      window.idx=((window.idx||0)+d+c.imgs.length)%c.imgs.length;
+      try{ syncGem(); }catch(e){}
+      if(window.__lbRender && document.getElementById('lb').classList.contains('on')) window.__lbRender();
+      upd();
+    }
+    prev.addEventListener('click',function(e){e.stopPropagation();go(-1);});
+    next.addEventListener('click',function(e){e.stopPropagation();go(1);});
+    stage.addEventListener('click',function(e){ if(e.target.closest && e.target.closest('.stnav')) e.stopPropagation(); });
+    upd();
+    window.__stUpdate=upd;
+  }
+  var ov=document.getElementById('ov');
+  if(ov){ new MutationObserver(build).observe(ov,{attributes:true,attributeFilter:['class']}); }
+})();
+</script><style>
+#mvclose{position:fixed;top:12px;right:12px;width:52px;height:52px;border-radius:50%;background:#fff;color:#111;
+  border:0;font:800 24px/52px Arial,sans-serif;text-align:center;padding:0;z-index:400;display:none;cursor:pointer;
+  box-shadow:0 6px 22px rgba(0,0,0,.55),0 0 0 3px rgba(255,255,255,.35)}
+#mvclose.on{display:block}
+#ov .close{display:none!important}
+.stnav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:70px;border:0;border-radius:14px;
+  background:#111!important;color:#fff!important;font:800 30px/1 Arial,sans-serif;z-index:12;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.45);
+  opacity:.96!important;visibility:visible!important}
+.stnav.prev{left:4px!important}.stnav.next{right:4px!important}
+.stnav:active{background:#000!important;transform:translateY(-50%) scale(.96)}
+.stcnt{position:absolute;left:8px;top:8px;background:rgba(12,14,18,.85);color:#fff;font:700 13px/1 Arial,sans-serif;
+  padding:8px 12px;border-radius:999px;z-index:12}
+#lb{position:fixed;inset:0;background:#050608;display:none;z-index:360}
+#lb.on{display:block}
+#lbimg{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-width:100vw;max-height:100vh;width:auto;height:auto}
+#lbc{position:absolute;top:14px;left:50%;transform:translateX(-50%);color:#fff;font:700 13px/1 Arial,sans-serif;
+  background:rgba(255,255,255,.18);padding:9px 15px;border-radius:999px;z-index:4}
+#lbprev,#lbnext{position:absolute!important;top:50%!important;left:auto!important;right:auto!important;
+  transform:translateY(-50%)!important;width:54px!important;height:78px!important;border:0!important;border-radius:14px!important;
+  background:#fff!important;color:#111!important;font:800 34px/1 Arial,sans-serif!important;z-index:4!important;cursor:pointer!important;
+  box-shadow:0 6px 18px rgba(0,0,0,.55)!important;opacity:1!important}
+#lbprev{left:6px!important}#lbnext{right:6px!important}
+#lbsave{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);background:#fff;color:#111;text-decoration:none;
+  font:700 14px/1 Arial,sans-serif;padding:13px 24px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.45);z-index:4}
+#lbclose{display:none!important}
+@media(max-width:900px){
+  #ov{z-index:320!important;padding:70px 8px 16px!important;background:#06070a!important}
+  #ov .sheet{grid-template-columns:1fr!important;width:100%!important;max-width:660px!important;margin:0 auto!important;
+    background:#fff!important;border-radius:14px!important;display:block!important;overflow:visible!important}
+  #ov .stage{position:relative!important;aspect-ratio:auto!important;height:auto!important;background:#f3f4f6!important;
+    border-radius:10px!important;cursor:zoom-in!important;padding:6px!important}
+  #ov .stage img,#mainimg{width:100%!important;height:auto!important;max-height:52vh!important;object-fit:contain!important;display:block!important;border-radius:8px!important}
+  #ov .thumbs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;max-height:none!important;
+    gap:7px!important;padding:9px 4px 3px!important;-webkit-overflow-scrolling:touch}
+  #ov .thumb{width:58px!important;height:58px!important;flex:0 0 auto!important}
+  #ov .info{max-height:none!important;padding:12px 8px 18px!important;overflow:visible!important;background:#fff!important;color:#16181d!important}
+  #ov .info h2{font-size:16px!important}
+  #ov .info table,#ov .info p,#ov .info div{color:#16181d!important}
+}
+</style><script>
+(function(){
+  if(window.__mv2) return; window.__mv2=1;
+  var lb=document.getElementById('lb');
+  if(!lb){
+    lb=document.createElement('div'); lb.id='lb';
+    lb.innerHTML='<img id="lbimg" alt=""><div id="lbc"></div><button id="lbprev">&#8249;</button>'
+      +'<button id="lbnext">&#8250;</button><a id="lbsave" target="_blank" rel="noopener">Baixar foto</a>';
+    document.body.appendChild(lb);
+  } else if(!document.getElementById('lbc')){
+    lb.innerHTML='<img id="lbimg" alt=""><div id="lbc"></div><button id="lbprev">&#8249;</button>'
+      +'<button id="lbnext">&#8250;</button><a id="lbsave" target="_blank" rel="noopener">Baixar foto</a>';
+  }
+  var img=document.getElementById('lbimg'), cb=document.getElementById('lbc'), save=document.getElementById('lbsave');
+  var x=document.createElement('button'); x.id='mvclose'; x.innerHTML='&#10005;';
+  document.body.appendChild(x);
+
+  function hi(u){ return String(u).replace(/resize,w_\d+/, 'resize,w_1600'); }
+  function render(){
+    var c=window.cur, i=window.idx||0;
+    if(!c||!c.imgs||!c.imgs.length) return;
+    var u=hi(c.imgs[i]);
+    if(img.getAttribute('src')!==u) img.src=u;
+    cb.textContent=(i+1)+' / '+c.imgs.length;
+    save.setAttribute('href',u);
+  }
+  window.__lbRender=render;
+  function openLb(){ lb.classList.add('on'); x.classList.add('on'); render(); }
+  function closeLb(){ lb.classList.remove('on'); if(!document.getElementById('ov').classList.contains('on')) x.classList.remove('on'); }
+  function step(d){
+    var c=window.cur; if(!c) return;
+    window.idx=((window.idx||0)+d+c.imgs.length)%c.imgs.length;
+    try{ if(typeof window.syncGem==='function') syncGem(); }catch(e){}
+    var sc=document.querySelector('.stcnt');
+    if(sc) sc.textContent=((window.idx)+1)+' / '+c.imgs.length;
+    if(lb.classList.contains('on')) render();
+  }
+  window.zOpen=openLb; window.zSync=render; window.__mvStep=step;
+  x.addEventListener('click',function(e){ e.stopPropagation();
+    if(lb.classList.contains('on')){ closeLb(); } else { document.getElementById('ov').classList.remove('on'); x.classList.remove('on'); }
+  });
+  document.getElementById('lbprev').addEventListener('click',function(e){e.stopPropagation();step(-1);});
+  document.getElementById('lbnext').addEventListener('click',function(e){e.stopPropagation();step(1);});
+  lb.addEventListener('click',function(e){ if(e.target===lb) closeLb(); });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){ if(lb.classList.contains('on')) closeLb(); }
+    if(!lb.classList.contains('on')) return;
+    if(e.key==='ArrowRight') step(1);
+    if(e.key==='ArrowLeft') step(-1);
+  });
+  var sx=null;
+  img.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+  img.addEventListener('touchend',function(e){
+    if(sx===null) return;
+    var dx=e.changedTouches[0].clientX-sx;
+    if(Math.abs(dx)>50) step(dx<0?1:-1);
+    sx=null;
+  },{passive:true});
+
+  function decorate(){
+    var ov=document.getElementById('ov');
+    if(!ov||!ov.classList.contains('on')) return;
+    ov.scrollTop=0;
+    x.classList.add('on');
+    var stage=document.getElementById('stage');
+    if(stage && !stage.querySelector('.stnav')){
+      var p=document.createElement('button'); p.className='stnav prev'; p.innerHTML='&#8249;';
+      var n=document.createElement('button'); n.className='stnav next'; n.innerHTML='&#8250;';
+      var c=document.createElement('div'); c.className='stcnt';
+      p.addEventListener('click',function(e){e.stopPropagation();step(-1);c.textContent=((window.idx||0)+1)+' / '+window.cur.imgs.length;});
+      n.addEventListener('click',function(e){e.stopPropagation();step(1);c.textContent=((window.idx||0)+1)+' / '+window.cur.imgs.length;});
+      stage.appendChild(p); stage.appendChild(n); stage.appendChild(c);
+      if(window.cur) c.textContent=((window.idx||0)+1)+' / '+window.cur.imgs.length;
+      stage.addEventListener('click',function(e){
+        if(e.target.closest && e.target.closest('.stnav')) return;
+        if(e.target.tagName==='IMG'||e.target===stage) openLb();
+      });
+    }
+  }
+  var ov0=document.getElementById('ov');
+  if(ov0) new MutationObserver(decorate).observe(ov0,{attributes:true,attributeFilter:['class']});
+  decorate();
+})();
+</script></body></html>
